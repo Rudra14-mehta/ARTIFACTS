@@ -38,7 +38,7 @@ The platform allows users to browse the latest news articles, explore categories
 
 1️⃣ Clone the repository
 ```bash
-git clone <your-repo-url>
+git clone <repo-url>
 cd Artifacts
 
 

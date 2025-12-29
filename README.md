@@ -72,7 +72,3 @@ npm run dev
 Frontend will run on: http://localhost:5173
 
 Database: MongoDB Atlas
-
-📝 License
-
-This project is licensed under the MIT License.
